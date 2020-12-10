@@ -1,0 +1,12 @@
+* Swaggerとは
+Swaggerは、OpenAPI仕様（OAS）と言われる、REST APIを定義するための標準仕様にもとづいて構築された一連のオープンソースツールです。
+
+** 設計規約 
+
+OpenAPI v2
+
+https://swagger.io/docs/specification/2-0/basic-structure/
+
+
+
+* S
