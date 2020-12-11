@@ -36,7 +36,11 @@ API定義を自動的に提供及び公開します。(sagger-ui)
 
 ** pomへの影響は避けられるか
 
-Swagger uses maven for build and deployment and its artifacts are available at Maven Central. You can use the maven dependencies with any dependency management system that supports maven dependencies such as Maven, Ivy and Gradle. If you're not using Maven, please refer to Not using Maven
+Swagger uses maven for build and deployment and its artifacts are available at Maven Central. 
+
+You can use the maven dependencies with any dependency management system that supports maven dependencies such as Maven, Ivy and Gradle. 
+
+If you're not using Maven, please refer to Not using Maven
 
 Integrating swagger-core into a JAX-RS application can be as easy as adding its dependency to the project POM:
 
@@ -69,8 +73,18 @@ Integrating swagger-core into a JAX-RS application can be as easy as adding its 
 
 ***  Swagger 2.X Not using Maven
 
-NOTE: Swagger Core 2.X produces OpenApi 3.0 definition files. If you're looking for swagger 1.5.X and OpenApi 2.0, please refer to 1.5.X JAX-RS Setup
-Projects that cannot utilize maven's dependencies would need to add the dependencies manually. Since those may change from version to version, the list of dependencies will not be documented here. Instead, it is advised that you clone the swagger-core repository, go to the directory of the relevant module (artifact) and run mvn dependency:list. That would give you a list of dependencies required by swagger-core which you would have to include manually in your application. Keep in mind this requires you to have maven installed but it does not require you to use maven for your project.
+NOTE: Swagger Core 2.X produces OpenApi 3.0 definition files. 
+
+If you're looking for swagger 1.5.X and OpenApi 2.0, please refer to 1.5.X JAX-RS Setup
+Projects that cannot utilize maven's dependencies would need to add the dependencies manually.
+
+Since those may change from version to version, the list of dependencies will not be documented here. Instead, 
+
+it is advised that you clone the swagger-core repository, go to the directory of the relevant module (artifact) and run mvn dependency:list. 
+
+That would give you a list of dependencies required by swagger-core which you would have to include manually in your application.
+
+Keep in mind this requires you to have maven installed but it does not require you to use maven for your project.
 
 ※see https://github.com/swagger-api/swagger-core/wiki/Swagger-2.X---Not-using-maven
 
@@ -78,7 +92,13 @@ Projects that cannot utilize maven's dependencies would need to add the dependen
 ポイント：
 
 1.依存関係を手動で追加する必要があります。
+
 2.それらはバージョンごとに変わる可能性があるため、依存関係のリストはここでは文書化されません。
 
 解決方法：
-代わりに、swagger-coreリポジトリのクローンを作成し、関連するモジュール（アーティファクト）のディレクトリに移動して、mvndependency：listを実行することをお勧めします。
+
+代わりに、swagger-coreリポジトリのクローンを作成し、
+
+関連するモジュール（アーティファクト）のディレクトリに移動して、
+
+mvndependency：listを実行することをお勧めします。
