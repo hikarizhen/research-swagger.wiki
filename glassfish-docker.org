@@ -1,0 +1,25 @@
+** glassfishサーバー
+
+*** docker
+
+■イメージを取得する。
+
+=$ docker pull glassfish=
+
+■取得したglassfishのイメージを確認する。
+
+=$ docker images=
+
+glassfish                    latest              7d04a1452d00        4 years ago         773MB
+
+■立ち上げ
+$ docker run -it --rm -p 8080:8080 glassfish:4.1-jdk8
+
+■立ち上げた　glassfishコンテナのcli へ
+
+
+
+
+参照URL
+
+https://utrhira.gitbooks.io/note/content/javaaps/glassfish/dockerized_use.html
