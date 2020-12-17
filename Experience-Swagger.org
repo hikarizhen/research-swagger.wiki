@@ -105,7 +105,39 @@ https://petstore.swagger.io/#/
 
 *** サーバーソースを生成する
 
+「Swagger Codegen 」を利用してソースを自動生成します。
+
+しばらく「Online generators」を利用してサーバー側のソースを生成します。
+
+下記のような感じです。
+
 [[https://github.com/hikarizhen/resource/blob/main/api/helloworld-gen-jax.png]]
+
+生成したソースは zip ファイルの形でダウンロードします。
+
+※オンライン生成ガイドライン
+https://github.com/swagger-api/swagger-codegen#online-generators
+
+生成したソース：
+https://github.com/hikarizhen/research-swagger/tree/main/gen
+
+
+*** 生成したソースをコンパイルする。
+
+=$ mvn clean package jetty:run=
+
+[[https://github.com/hikarizhen/resource/blob/main/api/jet_server_error1.png]]
+
+試してみる。
+
+http://localhost:8080/hello
+
+残念ですが、期待している情報は出力されませんでした。
+
+下記のエラー情報は出力された。
+
+org.glassfish.jersey.message.internal.WriterInterceptorExecutor$TerminalWriterInterceptor aroundWriteTo
+重大: MessageBodyWriter not found for media type=text/plain, type=class io.swagger.api.ApiResponseMessage, genericType=class io.swagger.api.ApiResponseMessage.
 
 
 * 課題
