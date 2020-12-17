@@ -69,12 +69,17 @@ https://swagger.io/tools/swagger-ui/
 
 ** API定義
 
+[Swagger Editor] を利用してAPIを定義する。
+
+[[https://github.com/hikarizhen/resource/blob/main/api/swagger-petstore.yml][petstore サンプル]]
 
 ** 出力されたドキュメントを見る
 
 https://petstore.swagger.io/#/
 
+[[https://github.com/hikarizhen/resource/blob/main/api/petstore_if1.png]]
 
+[[https://github.com/hikarizhen/resource/blob/main/api/petstore_if2.png]]
 
 ** Swagger Core
 　Swagger Core is a Java implementation of the OpenAPI Specification. Current version supports JAX-RS2.
