@@ -65,6 +65,15 @@ Swagger Specificationから動的にドキュメントを生成するツール
 
 https://swagger.io/tools/swagger-ui/
 
+* どう使うのか
+
+** API定義
+
+
+** 出力されたドキュメントを見る
+
+https://petstore.swagger.io/#/
+
 
 
 ** Swagger Core
