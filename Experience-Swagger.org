@@ -1,7 +1,71 @@
+** なぜSwagger
+
+変化し続ける要件に対応するために、API経由で連携するマイクロサービス的アーキテクチャが増えてきています。
+
+従来のモノリシックなアプリケーションについて、機能間のインターフェイスをどう管理するかという話が来ました。
+
+
 ** 基本知識
  
  Swaggerとは？
- 簡単に言えば、APIドキュメントを作成してくれるツールです。
+ 　
+　簡単に言えば、APIドキュメントを作成してくれるツールです。
+
+　RESTful APIのドキュメントや、サーバ、クライアントコード、エディタ、またそれらを扱うための仕様などを提供するフレームワークです。
+
+　=The World's Most Popular Framework for APIs= と言われています。
+
+** キーワード
+
+どの技術でも、関連用語がわからないと、理解し難しいです。
+
+*** Swagger Specification
+
+Swaggerを扱う上で中心となる概念で、Swaggerの仕様に準じた、RESTful APIインターフェイスを記述するためのフォーマット(YAML/JSON)
+
+Swagger EditorによってSpecificationは出来上がったので、ここからはソースコードを生成してみます。
+
+といっても、Swagger Editorを使用している場合には非常に簡単でGenerate ServerかGenerate Clientから生成したいコードの種類を選ぶだけです。
+
+https://swagger.io/docs/specification/about/
+
+https://swagger.io/specification/
+
+
+*** OpenAPI Specification
+
+OpenAPI Specification (formerly Swagger Specification) is an API description format for REST APIs. An OpenAPI file allows you to describe your entire API, including:
+
+Available endpoints (/users) and operations on each endpoint (GET /users, POST /users)
+Operation parameters Input and output for each operation Authentication methods
+Contact information, license, terms of use and other information.
+
+API specifications can be written in YAML or JSON. The format is easy to learn and readable to both humans and machines. The complete OpenAPI Specification can be found on GitHub: OpenAPI 3.0 Specification
+
+Swaggerをベースに作られたRESTful APIインターフェイスを記述するためのフォーマット(JSON)
+
+*** swagger-core
+
+JavaのコードからSwagger Specificationを生成するためのJavaライブラリ
+
+https://github.com/swagger-api/swagger-core
+
+*** Swagger Editor
+Swagger Specificationからクライアントコード生成するコマンドラインツール
+
+https://editor.swagger.io/
+
+*** Swagger Codegen
+Swagger Specificationからクライアントコード生成するコマンドラインツール
+
+https://github.com/swagger-api/swagger-codegen
+
+*** Swagger UI
+Swagger Specificationから動的にドキュメントを生成するツール
+
+https://swagger.io/tools/swagger-ui/
+
+
 
 ** Swagger Core
 　Swagger Core is a Java implementation of the OpenAPI Specification. Current version supports JAX-RS2.
