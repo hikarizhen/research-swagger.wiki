@@ -143,15 +143,9 @@ org.glassfish.jersey.message.internal.WriterInterceptorExecutor$TerminalWriterIn
 
 API定義のところ、text/plain は解析できないかと推察します、
 
-paths:
+producesに　"application/json"を入れ替えます。
 
-  /hello:
-
-    get:
-
-      produces:
-
-      - "application/json"
+[[https://github.com/hikarizhen/resource/blob/main/api/helloworld_def_json.png]]
 
 
 再度サーバー側のソースを生成して、ビルドした。
