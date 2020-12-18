@@ -139,6 +139,35 @@ http://localhost:8080/hello
 org.glassfish.jersey.message.internal.WriterInterceptorExecutor$TerminalWriterInterceptor aroundWriteTo
 重大: MessageBodyWriter not found for media type=text/plain, type=class io.swagger.api.ApiResponseMessage, genericType=class io.swagger.api.ApiResponseMessage.
 
+*** エラー対応
+
+API定義のところ、text/plain は解析できないかと推察します、
+
+=paths:=
+=  /hello:=
+=    get:=
+=      produces:=
+=      - *"application/json"*=
+
+
+再度サーバー側のソースを生成して、ビルドした。
+
+今回は結果は出ました。
+
+=$curl http://localhost:8080/hello=
+
+{"code":4,"type":"ok","message":"magic!"}
+
+出たメッセージは暗黙的な「HelloWorld」ではないです。
+
+パラメータを付き叩くと
+
+=$ curl http://localhost:8080/hello Cathy=
+
+{"code":4,"type":"ok","message":"magic!"}curl: (6) Could not resolve host: Cathy
+
+おそらく、helloAPIは呼ぼされていない気がします。
+
 
 * 課題
 ** Swaggerがどんな形で使えるか
@@ -222,3 +251,7 @@ Keep in mind this requires you to have maven installed but it does not require y
 関連するモジュール（アーティファクト）のディレクトリに移動して、
 
 mvndependency：listを実行することをお勧めします。
+
+* 参照URL
+
+[[https://howtodoinjava.com/jersey/jax-rs-jersey-ajax-multi-file-upload-example/][画像アップロードサンプル]]
