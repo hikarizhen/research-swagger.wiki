@@ -158,12 +158,6 @@ producesに　"application/json"を入れ替えます。
 
 出たメッセージは暗黙的な「HelloWorld」ではないです。
 
-パラメータを付き叩くと
-
-=$ curl http://localhost:8080/hello Cathy=
-
-{"code":4,"type":"ok","message":"magic!"}curl: (6) Could not resolve host: Cathy
-
 
 *** 生成したソースを修正する。
 
