@@ -151,7 +151,7 @@ paths:
 
       produces:
 
-      - *"application/json"*
+*      - "application/json"*
 
 
 再度サーバー側のソースを生成して、ビルドした。
