@@ -143,11 +143,15 @@ org.glassfish.jersey.message.internal.WriterInterceptorExecutor$TerminalWriterIn
 
 API定義のところ、text/plain は解析できないかと推察します、
 
-=paths:=
-=  /hello:=
-=    get:=
-=      produces:=
-=      - *"application/json"*=
+paths:
+
+  /hello:
+
+    get:
+
+      produces:
+
+      - *"application/json"*
 
 
 再度サーバー側のソースを生成して、ビルドした。
