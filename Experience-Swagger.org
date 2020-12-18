@@ -164,7 +164,27 @@ producesに　"application/json"を入れ替えます。
 
 {"code":4,"type":"ok","message":"magic!"}curl: (6) Could not resolve host: Cathy
 
-おそらく、helloAPIは呼ぼされていない気がします。
+
+*** 生成したソースを修正する。
+
+修正内容：
+
+gen/jaxrs-server/src/gen/java/io/swagger/api/HelloApi.java
+
+[[https://github.com/hikarizhen/resource/blob/main/api/helloworld_def_modi.png]]
+
+検証してみる：
+
+=$ curl http://localhost:8080/hello=
+{"code":4,"type":"ok","message":"hello swagger"}j
+
+[[https://github.com/hikarizhen/resource/blob/main/api/helloworld_verify.png]]
+
+=$ curl http://localhost:8080/hello?name=Cathy=
+{"code":4,"type":"ok","message":"hello Cathy"}
+
+[[https://github.com/hikarizhen/resource/blob/main/api/helloworld_verify_withparm.png]]
+
 
 
 * 課題
