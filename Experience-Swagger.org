@@ -300,7 +300,6 @@ mvndependency：listを実行することをお勧めします。
 
 [[https://howtodoinjava.com/jersey/jax-rs-jersey-ajax-multi-file-upload-example/][画像アップロードサンプル]]
 
-* 参照URL
 
 [[https://qiita.com/disc99/items/37228f5d687ad2969aa2][SwaggerでRESTful APIの管理]]
 
