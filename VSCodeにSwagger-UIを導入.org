@@ -1,0 +1,35 @@
+「SwaggerEditor」を使ってAPI定義ファイルを書けますが、
+
+セキュリティの視点でローカル環境に導入するとことも必要です。
+
+VSCodeにSwaggerUIの導入手順をまとめました。
+
+* 環境
+
+MAC　10.13.6
+
+VSCodeバージョン　Version: 1.39.2
+
+
+* 導入手順
+
+** 拡張機能を「SwaggerViewer」をインストール
+
+[command + shift + x] を選択し、拡張機能で「Swagger　Viewer」を検索する。
+
+[[https://github.com/hikarizhen/resource/blob/main/api/vs_import_ui.png]]
+
+
+[[https://github.com/hikarizhen/resource/blob/main/api/vs_import_ui2.png]]
+
+
+** 定義ファイルをPreviewする
+
+[[https://github.com/hikarizhen/resource/blob/main/api/vs_import_ui3.png]]
+
+「shift + alt + p」 でコマンドバレット画面を開く、「Preview Swagger」を選択すると
+
+[[https://github.com/hikarizhen/resource/blob/main/api/vs_import_ui_preview.png]]
+
+便利ですね。
+
