@@ -94,6 +94,9 @@ Swagger Specificationから動的にドキュメントを生成するツール
 
 https://swagger.io/tools/swagger-ui/
 
+[[https://github.com/hikarizhen/research-swagger/wiki/VSCodeにSwagger-UIを導入][VSCodeに導入]]
+
+
 ** Swagger Core
 　Swagger Core is a Java implementation of the OpenAPI Specification. Current version supports JAX-RS2.
 
