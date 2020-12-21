@@ -211,6 +211,21 @@ gen/jaxrs-server/src/gen/java/io/swagger/api/HelloApi.java
 
 [[https://github.com/hikarizhen/resource/blob/main/api/helloworld_verify_withparm.png]]
 
+* 発見した問題
+
+**  なんで「application/json」しか使えない
+
+FileApiのアノテーションについて、
+
+=@Produces({ "application/xml", "application/json" })=
+
+=$ curl http://localhost:8080/file/20201220001=
+
+HTTP ERROR 500　エラーが発生しました。理由不明です。
+
+模索してみると、 =@Produces({ "application/json" })=　のように使えると、無事に解けました。
+
+理由はなんでしょうか。
 
 
 * 課題
