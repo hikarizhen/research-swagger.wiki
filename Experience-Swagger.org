@@ -15,6 +15,35 @@
 
 　=The World's Most Popular Framework for APIs= と言われています。
 
+** ツールの関連
+
+*** 意思決定の方式
+
+企業経営は、意思決定の方式によって、「トップダウン経営」と「ボトムアップ経営」に分かれます。
+
+[[https://github.com/hikarizhen/resource/blob/main/api/decisionmaking1.jpg]]
+
+「トップダウン経営」とは、経営者や経営幹部が意思決定した内容に基づいて、現場従業員が行動することを徹底する経営となります。
+
+一方、「ボトムアップ経営」とは、現場従業員からの提案を基に意思決定していく経営となります。
+
+Swaggerにて、トップドウン形式とボトムアップ形式があります。
+
+[[https://github.com/hikarizhen/resource/blob/main/api/swagger_flow.png]]
+
+*** トップドウン
+
+1. Swagger EditorでSwagger Specificationを編集、定義
+
+1. Swagger CodegenでSwagger Specificationからソースコードを生成
+
+*** ボトムアップ
+
+1. 既に存在するREST APIのソースコードからSwagger Coreのアノテーションなどを使用しSwagger Specification定義
+
+1. 生成されたSwagger SpecificationをもとにSwagger UIによって、REST　APIをドキュメント化
+
+
 ** キーワード
 
 どの技術でも、関連用語がわからないと、理解し難しいです。
