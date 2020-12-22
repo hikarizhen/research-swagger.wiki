@@ -211,6 +211,40 @@ gen/jaxrs-server/src/gen/java/io/swagger/api/HelloApi.java
 
 [[https://github.com/hikarizhen/resource/blob/main/api/helloworld_verify_withparm.png]]
 
+* ファイル操作API例
+
+
+** API定義
+
+[[https://github.com/hikarizhen/research-swagger/blob/main/src/file_api.yaml][File API サンプル]]
+
+[[https://github.com/hikarizhen/resource/blob/main/api/file_def.png]]
+
+** 仮実装
+
+生成したソースにて、仮実装を行う。
+
+[[https://github.com/hikarizhen/research-swagger/blob/main/gen_v2/jaxrs-server/src/main/java/io/swagger/api/impl/FileApiServiceImpl.java][src/main/java/io/swagger/api/impl/FileApiServiceImpl.java　仮実装]]
+
+[[https://github.com/hikarizhen/resource/blob/main/api/file_src_modi.png]]
+
+
+** 検証
+
+=$ curl http://localhost:8080/file/1=
+
+{"id":"20201220001","name":"file_sample","status":"available"}
+
+
+=$ curl http://localhost:8080/file/2=
+
+{"code":2,"type":"warning","message":"file is not found."}
+
+=$ curl http://localhost:8080/file/3=
+
+{"code":1,"type":"error","message":"some error is raised."}
+
+
 * 発見した問題
 
 **  なんで「application/json」しか使えない
