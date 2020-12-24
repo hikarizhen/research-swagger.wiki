@@ -202,11 +202,13 @@ gen/jaxrs-server/src/gen/java/io/swagger/api/HelloApi.java
 検証してみる：
 
 =$ curl http://localhost:8080/hello=
-{"code":4,"type":"ok","message":"hello swagger"}j
+
+{"code":4,"type":"ok","message":"hello swagger"}
 
 [[https://github.com/hikarizhen/resource/blob/main/api/helloworld_verify.png]]
 
 =$ curl http://localhost:8080/hello?name=Cathy=
+
 {"code":4,"type":"ok","message":"hello Cathy"}
 
 [[https://github.com/hikarizhen/resource/blob/main/api/helloworld_verify_withparm.png]]
