@@ -126,4 +126,9 @@ Swagger UIを使用できるURLが表示されます。
 [[https://github.com/hikarizhen/resource/blob/main/api/nodejs_file_sample_verify.png]]
 
 ** Jaxrsと比べると
+
+=http://localhost:8080/docs=
+
+[[https://github.com/hikarizhen/resource/blob/main/api/nodejs_file_sample_docs.png]]
+
 Swagger　UIは自動的に導入され、ドキュメント生成は便利です。
