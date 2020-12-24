@@ -1,0 +1,55 @@
+* 背景
+
+Node.jsはJavaScriptの実行環境のことです。
+
+JavaScriptといえば、ブラウザ上で動くプログラム言語だと認識が多いです。
+
+Node.jsはサーバサイドでJavaScriptを動かすことができます。
+
+いままでNode.jsは少し触ったことがある程度、
+
+Swaggerの資料によると、SwaggerUIはNode環境で動作できると解読しました。
+
+これを機に勉強しようと思う。
+
+環境：Windows10 Enterprise
+
+**  C10K problem
+
+[[https://ja.wikipedia.org/wiki/C10K%E5%95%8F%E9%A1%8C][C10K問題]]
+
+なぜNode.jsを選択するのが、Node.js は　C10問題を解決する。
+
+apache HTTP Serverはどれだけ高性能なサーバを用意しても1万接続を超えるとパフォーマンスが上がらない。
+
+プロセスやスレッドが接続数に応じて増えることが原因と言われている。
+
+Node.jsはイベントループとノンブロッキングI/Oによりこの問題を解決した。
+
+参照URL：
+
+https://nodejs.org/ja/docs/guides/blocking-vs-non-blocking/
+
+Nodejsは、小規模のデータや計算ならば高速に処理できて, メモリの消費量も抑えらえる。
+
+* nodejsのインストール
+
+入手箇所
+
+https://nodejs.org/ja/download/
+
+ダウンロードされたインストーラを起動し、インストーラに従って次々ボタンを押すだけてよろしい。
+
+** バージョンを確認
+
+コマンドプロンプトを起動し、下記のコマンドで確認する。
+
+=>node --version=
+
+v14.15.3
+
+npmも一緒にインストールされているため、確認してみる。
+
+=>npm --version=
+6.14.9
+
