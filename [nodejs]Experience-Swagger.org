@@ -90,3 +90,26 @@ npmも一緒にインストールされているため、確認してみる。
 
 ** サーバーソースを生成
 
+「Swagger editor」でサンプルYamlファイルを読み込んで、Node.jsサーバー側用ソースを生成させます。
+
+https://editor.swagger.io/
+
+生成した　nodejs-server-server-generated.zip をプロジェクトの配置先に解凍します。
+
+** サーバーを起動する
+
+=c:\project\swagger\nodejs-server-server>npm start=
+
+=Your server is listening on port 8080 (http://localhost:8080)=
+
+=Swagger-ui is available on http://localhost:8080/docs=
+
+Swagger UIを使用できるURLが表示されます。
+
+=http://localhost:8080/hello=
+
+を叩くと、画面は真っ白です。
+実装は必要かと思います。
+
+
+** ソース修正
