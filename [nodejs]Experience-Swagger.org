@@ -94,6 +94,8 @@ npmも一緒にインストールされているため、確認してみる。
 
 https://editor.swagger.io/
 
+[[https://github.com/hikarizhen/resource/blob/main/api/nodejs_file_sample_def.png]]
+
 生成した　nodejs-server-server-generated.zip をプロジェクトの配置先に解凍します。
 
 ** サーバーを起動する
@@ -106,10 +108,22 @@ https://editor.swagger.io/
 
 Swagger UIを使用できるURLが表示されます。
 
+[[https://github.com/hikarizhen/resource/blob/main/api/nodejs_file_sample_run.png]]
+
 =http://localhost:8080/hello=
 
 を叩くと、画面は真っ白です。
 実装は必要かと思います。
 
-
 ** ソース修正
+
+[[業務の仮実装ソース][https://github.com/hikarizhen/research-swagger/blob/main/nodejs-server-server/service/DefaultService.js]]
+
+[[https://github.com/hikarizhen/resource/blob/main/api/nodejs_file_sample_modify.png]]
+
+** 検証
+
+[[https://github.com/hikarizhen/resource/blob/main/api/nodejs_file_sample_verify.png]]
+
+** Jaxrsと比べると
+Swagger　UIは自動的に導入され、ドキュメント生成は便利です。
