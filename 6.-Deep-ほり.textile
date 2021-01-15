@@ -1,10 +1,8 @@
 *Jettyについて*
 
 * Connect To Oracle
-** 配置
 ojdbc6.jarを配置
 パス：
-
 jaxrs-server\src\main\webapp\WEB-INF\lib
 
 ** jetty-env.xmlファイル作成
