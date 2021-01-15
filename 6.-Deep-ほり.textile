@@ -3,15 +3,13 @@
 * Connect To Oracle
 ojdbc6.jarを配置
 パス：
-jaxrs-server\src\main\webapp\WEB-INF\lib
+<pre><code>jaxrs-server\src\main\webapp\WEB-INF\lib</code></pre>
 
 ** jetty-env.xmlファイル作成
 配置パス：
-jaxrs-server\src\main\webapp\WEB-INF
-
+<pre><code>jaxrs-server\src\main\webapp\WEB-INF</code></pre>
 
 jetty-env.xmlファイル
-
 <pre>
 <code>
 <Configure id='oracledbdemo' class="org.eclipse.jetty.webapp.WebAppContext">
