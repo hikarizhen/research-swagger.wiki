@@ -1,0 +1,9 @@
+* Advanced REST client
+
+** インストール
+
+　https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo
+
+　Google ChromeでChromeウェブストアにアクセスし、「Chromeに追加」ボタンをクリックし、インストールします。
+
+Curコマンドより、コマンドの管理や作成は簡単になるはずです。
