@@ -1,0 +1,30 @@
+* Java開発環境構築
+** Javaのインストール
+　　[[https://www.oracle.com/java/technologies/javase-jdk15-downloads.html][Java15.0.1]]
+
+　　インストールガイドの通りインストールする。
+
+　　環境変数 - Path に「C:\Program Files\Java\jdk-15.0.1\bin」を追加する。
+
+　　コマンドプロンプトを起動して、Javaのバージョンを確認する。
+
+　　=java -version=
+
+java version "15.0.1" 2020-10-20
+
+Java(TM) SE Runtime Environment (build 15.0.1+9-18)
+
+Java HotSpot(TM) 64-Bit Server VM (build 15.0.1+9-18, mixed mode, sharing)
+
+
+** CheckStyle追加
+
+　　[[https://marketplace.visualstudio.com/items?itemName=shengchen.vscode-checkstyle][vscode-checkstyle]]
+
+** Run And Debug
+
+[[https://github.com/hikarizhen/resource/blob/main/vscode/java-run-debug.png]]
+
+[[https://github.com/hikarizhen/resource/blob/main/vscode/java-run-debug_1.png]]
+
+[[https://github.com/hikarizhen/resource/blob/main/vscode/java-run-debug_2.png]]
