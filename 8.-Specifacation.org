@@ -1,0 +1,6 @@
+
+* API定義
+
+
+** 配列定義
+https://swagger.io/docs/specification/data-models/data-types/#array
